@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ýyi ki Doðdun Sevgilim!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ec, #ffb3c6);
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(219, 112, 147, 0.3);
+            max-width: 600px;
+            width: 90%;
+            margin: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            position: relative;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            color: #ff477e;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .heart {
+            color: #ff477e;
+            font-size: 50px;
+            animation: beat .3s infinite alternate;
+            margin: 20px 0;
+        }
+
+        @keyframes beat {
+            to { transform: scale(1.1); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #5c5c5c;
+            text-align: justify;
+        }
+
+        .signature {
+            margin-top: 30px;
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #ff477e;
+            text-align: right;
+        }
+
+        /* Arka planda uçuþan küçük kalpler için */
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Müzik çalar kutusu stili */
+        .audio-player {
+            margin-top: 25px;
+            background: #fff0f3;
+            padding: 10px;
+            border-radius: 30px;
+            display: inline-block;
+            border: 1px solid #ffb3c6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Ýyi ki Doðdun Sevgilim! ??</h1>
+        <div class="heart">??</div>
+        
+        <p>
+            Hayatýmýn en güzel detayýna, en narin ve en güçlü kadýnýna... <br><br>
+            Bugün sadece senin doðduðun gün deðil, benim dünyamýn güzelleþtiði, hayatýmýn anlam bulduðu gün. O kadar yoðun, o kadar yorucu günlerin arasýnda bile etrafýna þifa daðýtýrken, bana olan sevginle benim de ruhumu iyileþtiriyorsun. Dünyadaki tüm hastalarýn senin o sevgi dolu ellerinde þifa bulmasý gibi, ben de senin kalbinde huzuru buldum.
+        </p>
+        <p>
+            Hayat bazen önümüze ne kadar zorluk çýkarýrsa çýkarsýn, kim ne derse desin ya da karþýmýzda kim durursa dursun; senin elini tuttuðum sürece her þeyin üstesinden gelebileceðimi biliyorum. Bizim sevgimiz, tüm yorgunluklarý, tüm engelleri aþacak kadar güçlü. Sen benim bu hayattaki en güvenli sýðýnaðýmsýn.
+        </p>
+        <p>
+            Yüzündeki o güzel tebessümün hiçbir zaman solmadýðý, o yorgun nöbetlerin ardýndan bile birbirimize sarýlarak dinleneceðimiz musmutlu yýllarýmýz olsun. Ýyi ki doðdun, iyi ki benim sevgilim oldun. Seni çok seviyorum.
+        </p>
+
+        <div class="signature">Her Zaman Yanýnda Olan Sevgilin...</div>
+
+        <div class="audio-player">
+            <p style="font-size: 0.85em; margin: 0 0 5px 0; color: #ff477e; text-align:center;">Bizim Ýçin Bir Müzik Aç...</p>
+            <audio controls autoplay loop>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Tarayýcýnýz müzik elementini desteklemiyor.
+            </audio>
+        </div>
+    </div>
+
+</body>
+</html>
